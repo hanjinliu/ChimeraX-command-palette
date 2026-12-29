@@ -1,5 +1,7 @@
 # ChimeraX-command-palette
 
+⚠️ Command palette is integrated to [CliX](https://github.com/hanjinliu/Chimerax-clix) and will be maintained there.
+
 ![](image.png)
 
 A command palette widget for ChimeraX.
